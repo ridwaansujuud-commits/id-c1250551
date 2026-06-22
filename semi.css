@@ -1,0 +1,73 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+   
+   
+}
+.table-container{
+    width: 80%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 1px 1p 15px rgba(207, 45, 45, 0.5);
+    border-radius: 8px;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-shadow: 7px 3px 15px rgb(207, 19, 19);
+    letter-spacing: 3px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    box-shadow: 0px 0px 15px red;
+}
+.madaxa-sare{
+  background-color:#2a656f;
+}
+
+th{
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #b0b0b0;
+}
+th:hover{
+    background-color: rgb(212, 218, 223);
+    color: rgb(34, 81, 98);
+    transition: 0.7s;
+}
+.days{
+    background-color:#aad3df;
+    background-color: ;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+
+
+td{
+    padding: 10px;
+    border: 1px solid #b0b0b0;
+    color: black;
+    font-size: 14px;
+}
+.sacaad{
+    color: #a32613;
+    font-weight: bold;
+    text-align: center;
+}
+.tr:hover{
+    background-color: #e5e3ec;
+    transition: 0.7s;
+    
+}
